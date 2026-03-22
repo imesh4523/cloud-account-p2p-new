@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudP2P - Cloud Account Market</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">☁️</span>
+                <span class="logo-text">CloudP2P</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-item active">Buy Crypto</a>
+                <a href="#" class="nav-item">Sell Crypto</a>
+                <a href="#" class="nav-item">Orders</a>
+                <a href="#" class="nav-item">My Ads</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-wallet">👤 Wallet</button>
+                <button class="btn btn-login">Log In/Sign Up</button>
+            </div>
+        </header>
+
+        <main class="main-layout">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="toggle-container">
+                    <button class="toggle-btn active" id="buy-toggle">BUY</button>
+                    <button class="toggle-btn" id="sell-toggle">SELL</button>
+                </div>
+
+                <div class="filter-group">
+                    <label>Amount (in USDT)</label>
+                    <input type="text" placeholder="Amount" class="filter-input">
+                </div>
+
+                <div class="filter-group">
+                    <label>Cloud Service Type</label>
+                    <div class="custom-select">
+                        <select id="cloud-service">
+                            <option>Google Cloud</option>
+                            <option>AWS</option>
+                            <option>Azure</option>
+                            <option>DigitalOcean</option>
+                            <option>Hetzner</option>
+                            <option>Vultr</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Transaction Crypto</label>
+                    <div class="custom-select">
+                        <select id="crypto-type">
+                            <option>USDT</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Verification Level</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox"> Verified Accounts
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="checkbox-container">
+                            <input type="checkbox"> New Accounts
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Content Area -->
+            <section class="content">
+                <div class="content-header">
+                    <div class="breadcrumb">Crypto > <span class="crypto-label">USDT 🔽</span></div>
+                </div>
+
+                <div class="table-container">
+                    <table class="market-table">
+                        <thead>
+                            <tr>
+                                <th>Seller <span class="sub-label">Seller name, Completion rate</span></th>
+                                <th>Cloud Service Type</th>
+                                <th>Account Status <span class="sub-label">Verified, Non-Verified</span></th>
+                                <th>Stock/Price <span class="sub-label">Stock in numbers, Price in USDT</span></th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="market-data">
+                            <!-- Rows will be injected by app.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
